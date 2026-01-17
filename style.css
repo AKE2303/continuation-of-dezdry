@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+.container {
+    width: 1200px;
+    max-width: 95%;
+    margin: auto;
+}
+
+
+.header {
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+
+.phone span {
+    font-size: 12px;
+    color: #777;
+}
+
+.logo {
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    color: #ff7a00;
+}
+
+
+.logo small {
+    display: block;
+    font-size: 12px;
+    color: #999;
+}
+
+.call-btn {
+    padding: 10px 20px;
+    border: 2px solid #ff7a00;
+    background: transparent;
+    color: #ff7a00;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+
+
+.hero {
+    background: url("hero.png") no-repeat center/cover;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    background: rgba(255, 255, 255, 0.684);
+}
+
+.hero-content {
+    position: relative;
+    padding: 100px 0;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #ff7a00;
+}
+
+.hero-text p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.btn.red {
+    background: #ff3b30;
+    color: #fff;
+}
+
+.btn.white {
+    background: #fff;
+    border: 2px solid #ddd;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 22px;
+    width: 220px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    position: relative;
+
+
+}
+
+.icon {
+    background: #ff7a00;
+    border-radius: 50%;
+    position: absolute;
+    content: '';
+    width: 42px;
+    height: 42px;
+    left: 38%;
+    top: -20px;
+
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    color: gray;
+}
+
+
+.hero1 {
+    max-width: 1392px;
+    margin: auto;
+}
+
+.warning {
+    background: #fff;
+    /* border: 2px solid #2b80ff; */
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin-bottom: 30px;
+    border-radius: 16px;
+}
+
+.warning .icon1 {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: orange;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.warning h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.warning p {
+    font-size: 16px;
+}
+
+.warning .danger {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    padding: 8px 14px;
+    margin-top: 12px;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.content {
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.left {
+    flex: 1;
+}
+
+.left h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.left h3 span {
+    font-weight: bold;
+}
+
+.sub {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.orange {
+    background: linear-gradient(135deg, #ff9800, #ff6a00);
+}
+
+.card h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.features {
+    margin-top: 20px;
+    list-style: none;
+}
+
+.features li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.features li::before {
+    content: "•";
+    color: orange;
+    position: absolute;
+    left: 0;
+}
+
+.right {
+    flex: 0.8;
+    text-align: center;
+}
+
+.right img {
+    max-width: 100%;
+    height: auto;
+}
+
+.partners {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+
+.partners strong {
+    color: orange;
+}
